@@ -10,7 +10,7 @@
 
 This repository documents my practical learning journey during the IT Simplera Solution System Administration & IT Infrastructure Services Internship.
 
-It contains six weeks of hands-on tasks focused on building, configuring, securing, and administering a Windows-based enterprise IT infrastructure.
+It contains seven weeks of hands-on tasks focused on building, configuring, securing, and administering a Windows-based enterprise IT infrastructure.
 
 The exercises follow a progressive learning approach, starting with virtualization and Windows client administration and moving toward Windows Server, Active Directory, and core domain infrastructure services.
 
@@ -103,6 +103,7 @@ Activities:
 
 ### Week 06 – Enterprise Virtualization with VMware ESXi
 
+Activities:
 - VMware ESXi 8 deployment in a nested virtualization environment.
 - Management network and DNS configuration.
 - ESXi host administration, service hardening and NTP.
@@ -112,6 +113,18 @@ Activities:
 
 **Key technologies:** VMware ESXi , DNS , NTP ,VMFS , Fedora server 
 
+### Week 07 – Cloud Infrastructure & AWS Integration
+
+Activities:
+- AWS root account security, MFA and IAM configuration.
+- Hybrid VPC networking with public and private subnets.
+- EC2 deployment and private S3 bucket configuration.
+- AWS CLI v2 installation and off-site backup synchronization.
+- AWS Systems Manager Hybrid Activation.
+- Fleet Manager and remote Run Command administration.
+
+**Key technologies:**AWS ,EC2 , VPC , MFA , IAM , S3 Bucket
+
 
 ## Repository Structure
 
@@ -119,24 +132,43 @@ Activities:
 ITSimplera-System-Administration-Internship/
 │
 ├── README.md
+|
 ├── Week-01-Virtual-Lab/
+|   └── Week-01-Virtual-Lab-Illustration.png
 │   └── Week-01-Report.pdf
 |   └── Week-01-Task.pdf
+|
 ├── Week-02-Client-Administration-Firewall-RDP/
+|   └── Week-02-Client-Administration-Illustration.png
 │   └── Week-02-Report.pdf
 |   └── Week-02-Task.pdf
+|
 ├── Week-03-Windows-Server-2019/
+|   └── Week-03-Windows-Server-2019-Illustration.png
 │   └── Week-03-Report.pdf
 |   └── Week-03-Task.pdf
+|
 ├── Week-04-Active-Directory/
+|   └── Week-04-Active-Directory-Illustration.png
 │   └── Week-04-Report.pdf
 |   └── Week-04-Task.pdf
+|
 ├── Week-05-DNS-DHCP-File-Services-GPO-NTP/
+|   └── Week-07-Cloud-Infrastructure-AWS-Illustration.png
 │   └── Week-05-Report.pdf
 |   └── Week-05-Task.pdf
-└── Week-06-Enterprise-Virtualization/
-    └── Week-06-Report.pdf
-    └── Week-06-Task.pdf
+|
+├── Week-06-Enterprise-Virtualization/
+|   └── Week-06-Enterprise-Virtualization-Illustration.png
+|   └── Week-06-Report.pdf
+|   └── Week-06-Task.pdf
+|
+└── Week-07-Cloud-Infrastructure-AWS-Integration/
+    └── Week-07-Cloud-Infrastructure-AWS-Illustration.png
+    └── Week-07-Report.pdf
+    └── Week-07-Task.pdf
+    
+
 
 ## Learning Outcomes
 
@@ -154,7 +186,7 @@ Through these practical exercises, I have developed and strengthened skills in:
 
 ## Acknowledgements
 
-I would like to thank **ITSimplera Solution** and **Tahir Zaman** for providing this practical learning opportunity, guidance, and structured weekly assignments.
+I would like to thank **IT Simplera Solution** and **Tahir Zaman** for providing this practical learning opportunity, guidance, and structured weekly assignments.
 
 This repository represents my progress throughout the internship and serves as a technical reference for the configurations and concepts explored in the lab.
 
